@@ -1,0 +1,78 @@
+[
+  {
+    "id": "tempo-fast",
+    "text": "전개가 빠르고 긴장감이 높은 편인가요?",
+    "hint": "액션/스릴 애니를 골라내는 질문",
+    "trait": {
+      "key": "tempo",
+      "value": "fast",
+      "weight": 1.2
+    }
+  },
+  {
+    "id": "tone-bright",
+    "text": "분위기가 가볍고 코믹한 편인가요?",
+    "hint": "슬라이스오브라이프 · 코미디 계열",
+    "trait": {
+      "key": "tone",
+      "value": "bright"
+    }
+  },
+  {
+    "id": "setting-school",
+    "text": "주 무대가 학교인가요?",
+    "hint": "학원물 vs 외부 세계를 구분",
+    "trait": {
+      "key": "setting",
+      "value": "school"
+    }
+  },
+  {
+    "id": "theme-sports",
+    "text": "스포츠나 경기 중심 서사인가요?",
+    "hint": "스포츠물 필터링",
+    "trait": {
+      "key": "theme",
+      "value": "sports",
+      "weight": 1.4
+    }
+  },
+  {
+    "id": "genre-fantasy",
+    "text": "이세계/판타지 요소가 핵심인가요?",
+    "hint": "마법/이세계 계열",
+    "trait": {
+      "key": "genre",
+      "value": "fantasy"
+    }
+  },
+  {
+    "id": "audience-grown",
+    "text": "무거운 주제나 잔혹한 장면이 나오나요?",
+    "hint": "성인 취향 여부",
+    "trait": {
+      "key": "audience",
+      "value": "mature",
+      "weight": 1.1
+    }
+  },
+  {
+    "id": "format-film",
+    "text": "극장판(단편 영화)인가요?",
+    "hint": "시리즈 vs 단편",
+    "trait": {
+      "key": "format",
+      "value": "film"
+    }
+  },
+  {
+    "id": "theme-music",
+    "text": "음악/아이돌 요소가 스토리 핵심인가요?",
+    "hint": "아이돌물, 음악물 감지",
+    "trait": {
+      "key": "theme",
+      "value": "music"
+    }
+  }
+]
+

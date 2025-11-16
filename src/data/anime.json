@@ -1,0 +1,88 @@
+[
+  {
+    "id": "aot",
+    "title": "진격의 거인",
+    "emoji": "⚔️",
+    "description": "거대한 벽 밖의 비밀을 파헤치는 다크 판타지",
+    "tags": {
+      "tempo": "fast",
+      "tone": "dark",
+      "setting": "fantasy",
+      "genre": "fantasy",
+      "audience": "mature",
+      "format": "series",
+      "theme": "rebellion"
+    }
+  },
+  {
+    "id": "haikyuu",
+    "title": "하이큐!!",
+    "emoji": "🏐",
+    "description": "열정 넘치는 고등학교 배구부 성장담",
+    "tags": {
+      "tempo": "fast",
+      "tone": "bright",
+      "setting": "school",
+      "theme": "sports",
+      "audience": "teen",
+      "format": "series"
+    }
+  },
+  {
+    "id": "violet",
+    "title": "바이올렛 에버가든",
+    "emoji": "💌",
+    "description": "전쟁 후 감정을 배워 가는 자동수기 인형 이야기",
+    "tags": {
+      "tempo": "medium",
+      "tone": "melancholy",
+      "setting": "fantasy",
+      "genre": "drama",
+      "audience": "teen",
+      "format": "series"
+    }
+  },
+  {
+    "id": "kimi",
+    "title": "너의 이름은.",
+    "emoji": "🌠",
+    "description": "시간과 몸이 뒤바뀐 두 소년소녀의 극장판 판타지",
+    "tags": {
+      "tempo": "medium",
+      "tone": "bright",
+      "setting": "school",
+      "genre": "fantasy",
+      "format": "film"
+    }
+  },
+  {
+    "id": "bocchi",
+    "title": "봇치 더 록!",
+    "emoji": "🎸",
+    "description": "내성적인 기타리스트의 밴드 성장기",
+    "tags": {
+      "tempo": "medium",
+      "tone": "bright",
+      "setting": "school",
+      "theme": "music",
+      "genre": "slice",
+      "audience": "teen",
+      "format": "series"
+    }
+  },
+  {
+    "id": "demon-slayer",
+    "title": "귀멸의 칼날",
+    "emoji": "🔥",
+    "description": "혈귀에게 가족을 잃은 소년의 복수극",
+    "tags": {
+      "tempo": "fast",
+      "tone": "dark",
+      "genre": "fantasy",
+      "setting": "fantasy",
+      "audience": "mature",
+      "format": "series"
+    }
+  }
+]
+
